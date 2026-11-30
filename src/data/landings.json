@@ -975,11 +975,11 @@
     "resumen": "Landing para estudios de pilates, yoga y barre: clases con lugar desde el inicio, qué clase te toca, paquetes con IVA, clase muestra y portal de alumna.",
     "para": "Estudios boutique de pilates reformer, mat, barre y yoga, de 4 a 12 camas: clase muestra, horario con cupo, paquetes y seguimiento de alumnas.",
     "incluye": [
-      "Tu página con tus fotos y colores: cada sección contesta una duda de tu alumna, con un índice siempre a la vista en la computadora y accesos a un toque en el celular",
+      "Tu página con tus fotos y colores: cada sección contesta una duda de tu alumna, con la cabecera siempre a la vista en la computadora y Horario, Mis clases, WhatsApp y Menú a un toque en el celular",
       "Las próximas clases con lugar desde el primer pantallazo: hora, nivel y cuántos lugares quedan",
       "\"¿Qué clase me toca?\": tres preguntas y te dice clase y nivel, sin guardar respuestas",
       "Horario de la semana con nivel, instructora, camas libres y lista de espera; el mensaje llega con clase, día y hora",
-      "Clase muestra con su precio y sus reglas, a dos toques desde el inicio, y tu primera clase en 4 pasos con qué llevar",
+      "Clase muestra con su precio y sus reglas, a dos toques desde el inicio, y tu primera clase en 4 pasos dentro del horario",
       "Paquetes con total con IVA, precio por clase, vigencia y \"te conviene\"; ilimitado con cargo automático y cancelación a la vista; clases privadas y semiprivadas en la misma sección",
       "Promociones y avisos que se quitan solos, con las mismas reglas de cancelación y tolerancia en toda la página",
       "Instructoras con foto y sus clases, salas y vestidores, en una sola sección del estudio",
@@ -1021,54 +1021,54 @@
       "mat"
     ],
     "plazo": "3 a 5 días hábiles",
-    "tema_por_defecto": "huizache",
+    "tema_por_defecto": "cantera",
     "temas": [
       {
-        "id": "huizache",
-        "nombre": "Huizache",
-        "fondo": "#F4CC47",
-        "superficie": "#FFFFFF",
-        "tinta": "#14201A",
-        "acento": "#1F5136",
-        "texto_acento": "#FFFFFF",
-        "nombre_en": "Sweet acacia"
+        "id": "cantera",
+        "nombre": "Cantera",
+        "fondo": "#EFE4DB",
+        "superficie": "#FAF5F1",
+        "tinta": "#3A2923",
+        "acento": "#4B5835",
+        "texto_acento": "#FAF5F1",
+        "nombre_en": "Quarry stone"
       },
       {
-        "id": "agave",
-        "nombre": "Agave",
-        "fondo": "#92C7B9",
-        "superficie": "#FFFFFF",
-        "tinta": "#0E2422",
-        "acento": "#1F3566",
-        "texto_acento": "#FFFFFF",
-        "nombre_en": "Agave"
+        "id": "arena",
+        "nombre": "Arena",
+        "fondo": "#E9DFCD",
+        "superficie": "#F7F2E8",
+        "tinta": "#32281D",
+        "acento": "#2F4D48",
+        "texto_acento": "#F7F2E8",
+        "nombre_en": "Sand"
       },
       {
-        "id": "mamey",
-        "nombre": "Mamey",
-        "fondo": "#F49D78",
-        "superficie": "#FFFFFF",
-        "tinta": "#171A2B",
-        "acento": "#0F4A44",
-        "texto_acento": "#FFFFFF",
-        "nombre_en": "Mamey"
+        "id": "cal",
+        "nombre": "Cal",
+        "fondo": "#EEECE7",
+        "superficie": "#FCFBF9",
+        "tinta": "#23262A",
+        "acento": "#3D5468",
+        "texto_acento": "#FCFBF9",
+        "nombre_en": "Limewash"
       },
       {
-        "id": "sombra",
-        "nombre": "Sombra",
-        "fondo": "#132A1F",
-        "superficie": "#1C3629",
-        "tinta": "#F2F5EE",
-        "acento": "#F4CC47",
-        "texto_acento": "#132A1F",
-        "nombre_en": "Shade"
+        "id": "cacao",
+        "nombre": "Cacao",
+        "fondo": "#2A1F1A",
+        "superficie": "#342722",
+        "tinta": "#F4EAE2",
+        "acento": "#CBD5A8",
+        "texto_acento": "#2A1F1A",
+        "nombre_en": "Cocoa"
       }
     ],
     "captura_movil": "src/assets/landings/pilates-yoga/movil.png",
     "captura_escritorio": "src/assets/landings/pilates-yoga/escritorio.png",
     "ficha_tecnica": {
-      "peso_kb": 171,
-      "lighthouse_movil": 100
+      "peso_kb": 156,
+      "lighthouse_movil": 99
     },
     "en": {
       "giro": "Pilates, yoga and barre studios",
@@ -1077,11 +1077,11 @@
       "para": "Boutique reformer, mat, barre and yoga studios with 4 to 12 reformers: trial classes, schedule with capacity, packages and member follow-up.",
       "plazo": "3 to 5 business days",
       "incluye": [
-        "Your page with your photos and colors: every section answers a student's question, with an index always in view on desktop and one-tap shortcuts on mobile",
+        "Your page with your photos and colors: every section answers a student's question, with the header always in view on desktop and Schedule, My classes, WhatsApp and Menu one tap away on mobile",
         "The next classes with open spots from the first screen: time, level and how many spots are left",
         "\"Which class suits me?\": three questions give a class and level, with no answers stored",
         "Weekly schedule with level, instructor, open reformers and waitlist; the message arrives with class, day and time",
-        "Trial class with its price and rules, two taps from the top, and your first class in 4 steps with what to bring",
+        "Trial class with its price and rules, two taps from the top, and your first class in 4 steps inside the schedule",
         "Packages with VAT-inclusive total, price per class, expiry and \"best for you\"; unlimited plan with auto-renewal and cancellation in plain sight; private and semi-private sessions in the same section",
         "Promotions and notices that expire on their own, with the same cancellation and late-arrival rules across the page",
         "Instructors with photo and their classes, rooms and changing rooms, in one studio section",
