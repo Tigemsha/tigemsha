@@ -1123,5 +1123,165 @@
         "mat"
       ]
     }
+  },
+  {
+    "codigo": "TGM-008",
+    "slug": "salones-eventos",
+    "giro": "Salones y jardines de eventos",
+    "nombre": "Fecha libre",
+    "familia": "eventos",
+    "fecha": "2026-12-02",
+    "precio_desde": 3500,
+    "mantenimiento_mes": 400,
+    "resumen": "Landing para jardines y salones de eventos: fechas libres por mes, total con IVA en tres toques y portal del cliente.",
+    "para": "Jardines, quintas y salones de eventos que rentan por fecha (bodas, XV años, bautizos, cumpleaños y posadas): un evento por día, paquetes por persona y anticipo para apartar.",
+    "incluye": [
+      "Calendario de fechas libres, apartadas y ocupadas de 18 meses; un toque arma el WhatsApp con la fecha",
+      "Los próximos sábados libres desde el primer pantallazo, en un cable de focos",
+      "Cotizador de 3 toques: total con IVA, precio por persona, anticipo y pagos; el WhatsApp llega con todo escrito",
+      "La barra de tu fiesta: la fecha elegida y su total viajan contigo y el WhatsApp manda lo que ya elegiste",
+      "Espacios con cuántos caben sentados y de pie, y el plan si llueve",
+      "Paquetes con lo que incluyen y lo que va aparte, en sábado o viernes y domingo, y qué puedes traer de fuera",
+      "Tu fiesta hora por hora, en fotos, con los montajes por tipo de fiesta",
+      "Anticipo, pagos y cancelación en una sola regla, con contrato registrado en Profeco y pago de muestra",
+      "Agenda de visita, promociones que caducan solas y avisos de días cerrados",
+      "Demo funcional del portal \"Tu evento\": días que faltan, pagos, lo elegido, fechas clave y cambios por WhatsApp (conectarlo a tu sistema se cotiza aparte)"
+    ],
+    "editable": [
+      "Nombre, logo, colonia y fotos",
+      "Fechas libres, apartadas y ocupadas",
+      "Espacios y capacidades",
+      "Paquetes y precios con IVA",
+      "Anticipo, pagos y reglas de cancelación",
+      "Horas de la fiesta",
+      "Promociones y avisos",
+      "Horas de visita",
+      "El portal",
+      "WhatsApp y mensajes",
+      "Enlace de pago",
+      "Preguntas frecuentes",
+      "Colores y tema",
+      "Razón social, contrato y aviso de privacidad"
+    ],
+    "palabras_clave": [
+      "jardín de eventos",
+      "salón de eventos",
+      "salón de fiestas",
+      "jardín para bodas",
+      "XV años",
+      "posadas",
+      "bautizos",
+      "fechas disponibles",
+      "calendario de fechas",
+      "cotizador de eventos",
+      "banquete por persona",
+      "taquiza",
+      "anticipo",
+      "contrato Profeco",
+      "portal del cliente",
+      "Zapopan"
+    ],
+    "plazo": "3 a 5 días hábiles",
+    "tema_por_defecto": "tarde",
+    "temas": [
+      {
+        "id": "tarde",
+        "nombre": "Tarde",
+        "fondo": "#EDEDEA",
+        "superficie": "#F9F9F7",
+        "tinta": "#251A1C",
+        "acento": "#7A2534",
+        "texto_acento": "#FBF5EF",
+        "nombre_en": "Dusk"
+      },
+      {
+        "id": "hora-azul",
+        "nombre": "Hora azul",
+        "fondo": "#E7EBEE",
+        "superficie": "#F6F8F9",
+        "tinta": "#18222D",
+        "acento": "#224D78",
+        "texto_acento": "#F6F8F9",
+        "nombre_en": "Blue hour"
+      },
+      {
+        "id": "cobre",
+        "nombre": "Cobre",
+        "fondo": "#ECE9E4",
+        "superficie": "#F9F7F4",
+        "tinta": "#2A1E16",
+        "acento": "#86391A",
+        "texto_acento": "#F9F7F4",
+        "nombre_en": "Copper"
+      },
+      {
+        "id": "noche",
+        "nombre": "Noche",
+        "fondo": "#1D1417",
+        "superficie": "#271C20",
+        "tinta": "#F3EAE4",
+        "acento": "#F2DFC8",
+        "texto_acento": "#5A1A28",
+        "nombre_en": "Night"
+      }
+    ],
+    "captura_movil": "src/assets/landings/salones-eventos/movil.png",
+    "captura_escritorio": "src/assets/landings/salones-eventos/escritorio.png",
+    "ficha_tecnica": {
+      "peso_kb": 243,
+      "lighthouse_movil": 94
+    },
+    "en": {
+      "giro": "Event gardens and party halls",
+      "nombre": "Open date",
+      "resumen": "Landing page for event gardens and halls: open dates by month, a total with VAT in three taps and a client portal.",
+      "para": "Event gardens, estates and halls rented by date (weddings, quinceañeras, christenings, birthdays and holiday parties): one event per day, per-guest packages and a deposit to book.",
+      "plazo": "3 to 5 business days",
+      "incluye": [
+        "Availability calendar with open, on-hold and booked dates for 18 months; one tap writes the WhatsApp with the date",
+        "The next open Saturdays on the first screen, on a string of lights",
+        "Three-tap quote: total with VAT, price per guest, deposit and payments; the WhatsApp arrives fully written",
+        "The party bar: the chosen date and its total travel with you and WhatsApp sends what you already picked",
+        "Spaces with seated and standing capacity, and the rain plan",
+        "Packages with what's included and what's extra, on Saturday or Friday and Sunday, and what you can bring yourself",
+        "The party hour by hour, in photos, with set-ups by type of party",
+        "Deposit, payments and cancellation in one rule, with a Profeco-registered contract and a sample payment",
+        "Visit booking, offers that expire on their own and closed-day notices",
+        "Working demo of the \"Your event\" portal: days left, payments, choices, key dates and changes over WhatsApp (connecting it to your system is quoted separately)"
+      ],
+      "editable": [
+        "Name, logo, neighborhood and photos",
+        "Open, on-hold and booked dates",
+        "Spaces and capacity",
+        "Packages and prices with VAT",
+        "Deposit, payments and cancellation rules",
+        "Party schedule",
+        "Offers and notices",
+        "Visit hours",
+        "The portal",
+        "WhatsApp and messages",
+        "Payment link",
+        "FAQ",
+        "Colors and theme",
+        "Legal name, contract and privacy notice"
+      ],
+      "palabras_clave": [
+        "event garden",
+        "event venue",
+        "party hall",
+        "wedding garden",
+        "quinceañera",
+        "holiday parties",
+        "christenings",
+        "available dates",
+        "availability calendar",
+        "event quote",
+        "catering per guest",
+        "taco buffet",
+        "deposit",
+        "client portal",
+        "Zapopan"
+      ]
+    }
   }
 ]

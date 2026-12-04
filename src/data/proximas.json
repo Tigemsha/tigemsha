@@ -1,24 +1,5 @@
 [
   {
-    "orden": 8,
-    "slug": "salones-eventos",
-    "nombre": "Salones y jardines de eventos",
-    "nombre_en": "Event halls and gardens",
-    "familia": "eventos",
-    "palabras_clave": [
-      "salon",
-      "jardin",
-      "bodas",
-      "xv anos",
-      "fiestas"
-    ],
-    "palabras_clave_en": [
-      "venue",
-      "weddings",
-      "party hall"
-    ]
-  },
-  {
     "orden": 9,
     "slug": "fisioterapia",
     "nombre": "Fisioterapia y rehabilitación",
@@ -83,6 +64,24 @@
     "palabras_clave_en": [
       "solar",
       "solar panels"
+    ]
+  },
+  {
+    "orden": 13,
+    "slug": "talleres-mecanicos",
+    "nombre": "Talleres mecánicos",
+    "nombre_en": "Auto repair shops",
+    "familia": "servicios",
+    "palabras_clave": [
+      "taller",
+      "mecanico",
+      "autos",
+      "servicio automotriz"
+    ],
+    "palabras_clave_en": [
+      "mechanic",
+      "auto repair",
+      "garage"
     ]
   }
 ]
