@@ -1283,5 +1283,161 @@
         "Zapopan"
       ]
     }
+  },
+  {
+    "codigo": "TGM-009",
+    "slug": "fisioterapia",
+    "giro": "Fisioterapia y rehabilitación",
+    "nombre": "Dónde te duele",
+    "familia": "salud",
+    "fecha": "2026-12-08",
+    "precio_desde": 3500,
+    "mantenimiento_mes": 400,
+    "resumen": "Landing para consultorios de fisioterapia: el paciente toca dónde le duele, ve cuánto cuesta, elige día y hora y manda su cita armada por WhatsApp.",
+    "para": "Consultorios de fisioterapia y rehabilitación (espalda, rodilla, hombro, lesiones deportivas, después de una cirugía y adulto mayor), en consultorio y a domicilio, con valoración, sesiones y paquetes.",
+    "incluye": [
+      "Foto-mapa en el hero: seis puntos sobre una valoración; cada uno dice qué casos atendemos, cuánto cuesta y arma el WhatsApp de esa zona",
+      "Mapa del cuerpo de frente y de espalda que se da la vuelta: cada zona dice cómo se revisa y qué técnicas usamos",
+      "Precios con IVA en consultorio y a domicilio, paquetes de 5 y 10 con su vigencia, y lo que pide tu seguro",
+      "Horarios libres de la semana: el carnet de cita junta zona, día, hora, lugar y precio en un solo mensaje",
+      "Atención a domicilio con colonias, traslado incluido y lo que llevamos",
+      "Fisioterapeutas con cédula profesional e institución a la vista",
+      "Tu primera visita en cuatro pasos, qué llevar y las preguntas de siempre",
+      "Promociones que caducan solas y avisos de días cerrados en una sola lista",
+      "Demo funcional del portal del paciente: sesiones que quedan, próxima cita, ejercicios en casa y recibos (conectarlo a tu sistema se cotiza aparte)",
+      "Funciona sin JavaScript, con letra de 16 px o más y botones grandes para adultos mayores"
+    ],
+    "editable": [
+      "Nombre, logo, colonia y fotos",
+      "Zonas, casos y técnicas",
+      "Precios con IVA y paquetes",
+      "Horarios libres y días cerrados",
+      "Colonias a domicilio y su precio",
+      "Equipo con cédula profesional",
+      "Promociones y avisos",
+      "El portal del paciente",
+      "WhatsApp y mensajes",
+      "Preguntas de la primera visita",
+      "Colores y tema",
+      "Razón social, responsable sanitario y aviso de privacidad"
+    ],
+    "palabras_clave": [
+      "fisioterapia",
+      "rehabilitación",
+      "fisioterapeuta en León",
+      "terapia física",
+      "dolor de espalda",
+      "dolor de rodilla",
+      "lesión deportiva",
+      "rehabilitación después de cirugía",
+      "adulto mayor",
+      "fisioterapia a domicilio",
+      "valoración",
+      "paquetes de sesiones",
+      "cédula profesional",
+      "reembolso de seguro",
+      "portal del paciente",
+      "Jardines del Moral"
+    ],
+    "plazo": "3 a 5 días hábiles",
+    "tema_por_defecto": "ventana",
+    "temas": [
+      {
+        "id": "ventana",
+        "nombre": "Ventana",
+        "fondo": "#EDECE9",
+        "superficie": "#F9F8F6",
+        "tinta": "#2A211C",
+        "acento": "#3D2C22",
+        "texto_acento": "#F9F4EE",
+        "nombre_en": "Window"
+      },
+      {
+        "id": "piedra",
+        "nombre": "Piedra",
+        "fondo": "#E3E1DD",
+        "superficie": "#F4F3F0",
+        "tinta": "#1F2326",
+        "acento": "#2A3136",
+        "texto_acento": "#F4F3F0",
+        "nombre_en": "Stone"
+      },
+      {
+        "id": "barro",
+        "nombre": "Barro",
+        "fondo": "#ECE3DD",
+        "superficie": "#F9F4F0",
+        "tinta": "#2C1E19",
+        "acento": "#6B3626",
+        "texto_acento": "#FBF3EE",
+        "nombre_en": "Clay"
+      },
+      {
+        "id": "penumbra",
+        "nombre": "Penumbra",
+        "fondo": "#171A19",
+        "superficie": "#212524",
+        "tinta": "#EEEAE3",
+        "acento": "#ECE6DC",
+        "texto_acento": "#1F2322",
+        "nombre_en": "Dusk"
+      }
+    ],
+    "captura_movil": "src/assets/landings/fisioterapia/movil.png",
+    "captura_escritorio": "src/assets/landings/fisioterapia/escritorio.png",
+    "ficha_tecnica": {
+      "peso_kb": 144,
+      "lighthouse_movil": 99
+    },
+    "en": {
+      "giro": "Physiotherapy and rehabilitation",
+      "nombre": "Where it hurts",
+      "resumen": "Landing page for physiotherapy practices: patients tap where it hurts, see what it costs, pick a day and time and send the whole booking by WhatsApp.",
+      "para": "Physiotherapy and rehabilitation practices (back, knee, shoulder, sports injuries, post-surgery rehab and older adults), at the practice and at home, with assessment, sessions and packs.",
+      "plazo": "3 to 5 business days",
+      "incluye": [
+        "Photo map in the hero: six points over an assessment; each one shows the cases we see, the price and writes the WhatsApp for that area",
+        "A front and back body map that turns around: each area says how it is assessed and which techniques we use",
+        "Prices with VAT at the practice and at home, 5 and 10-session packs with their validity, and what your insurer asks for",
+        "This week's open times: the visit card gathers area, day, time, place and price in one message",
+        "Home visits with areas covered, travel included and what we bring",
+        "Physiotherapists with their professional licence and school shown",
+        "Your first visit in four steps, what to bring and the usual questions",
+        "Offers that expire on their own and closed-day notices from a single list",
+        "Working demo of the patient portal: sessions left, next visit, home exercises and receipts (connecting it to your system is quoted separately)",
+        "Works without JavaScript, with 16 px or larger text and big buttons for older adults"
+      ],
+      "editable": [
+        "Name, logo, neighborhood and photos",
+        "Body areas, cases and techniques",
+        "Prices with VAT and packs",
+        "Open times and closed days",
+        "Home-visit areas and price",
+        "Team with professional licence",
+        "Offers and notices",
+        "The patient portal",
+        "WhatsApp and messages",
+        "First-visit questions",
+        "Colors and theme",
+        "Legal name, health officer and privacy notice"
+      ],
+      "palabras_clave": [
+        "physiotherapy",
+        "rehabilitation",
+        "physical therapy",
+        "back pain",
+        "knee pain",
+        "sports injury",
+        "post-surgery rehab",
+        "older adults",
+        "home physiotherapy",
+        "assessment",
+        "session packs",
+        "professional licence",
+        "insurance reimbursement",
+        "patient portal",
+        "León"
+      ]
+    }
   }
 ]
