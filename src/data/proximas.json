@@ -1,23 +1,5 @@
 [
   {
-    "orden": 10,
-    "slug": "nutriologos",
-    "nombre": "Nutriólogos y control de peso",
-    "nombre_en": "Nutritionists and weight control",
-    "familia": "salud",
-    "palabras_clave": [
-      "nutriologo",
-      "nutricion",
-      "dieta",
-      "bajar de peso"
-    ],
-    "palabras_clave_en": [
-      "nutritionist",
-      "diet",
-      "weight loss"
-    ]
-  },
-  {
     "orden": 11,
     "slug": "cirugia-plastica",
     "nombre": "Cirugía plástica",
@@ -83,6 +65,22 @@
       "doctor",
       "physician",
       "specialist"
+    ]
+  },
+  {
+    "orden": 15,
+    "slug": "escuelas-ingles",
+    "nombre": "Escuelas de inglés",
+    "nombre_en": "English schools",
+    "familia": "educacion",
+    "palabras_clave": [
+      "ingles",
+      "idiomas",
+      "clases de ingles"
+    ],
+    "palabras_clave_en": [
+      "english school",
+      "language school"
     ]
   }
 ]
