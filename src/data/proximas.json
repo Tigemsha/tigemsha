@@ -1,21 +1,5 @@
 [
   {
-    "orden": 11,
-    "slug": "cirugia-plastica",
-    "nombre": "Cirugía plástica",
-    "nombre_en": "Plastic surgery",
-    "familia": "salud",
-    "palabras_clave": [
-      "cirujano plastico",
-      "cirugia estetica",
-      "lipo"
-    ],
-    "palabras_clave_en": [
-      "plastic surgeon",
-      "cosmetic surgery"
-    ]
-  },
-  {
     "orden": 12,
     "slug": "paneles-solares",
     "nombre": "Instaladores de paneles solares",
@@ -81,6 +65,23 @@
     "palabras_clave_en": [
       "english school",
       "language school"
+    ]
+  },
+  {
+    "orden": 16,
+    "slug": "guarderias",
+    "nombre": "Guarderías y estancias infantiles",
+    "nombre_en": "Daycares",
+    "familia": "educacion",
+    "palabras_clave": [
+      "guarderia",
+      "estancia infantil",
+      "maternal"
+    ],
+    "palabras_clave_en": [
+      "daycare",
+      "childcare",
+      "nursery"
     ]
   }
 ]
