@@ -1603,7 +1603,7 @@
     "fecha": "2026-12-14",
     "precio_desde": 3500,
     "mantenimiento_mes": 400,
-    "resumen": "Landing bilingüe para cirujanos plásticos, luminosa como agua clara: la paciente elige su cirugía en un selector con fotos, ve el precio total con lo que incluye y lo que no, comprueba cédulas y hospital (con recorrido en fotos), aparta su valoración en hora de Tijuana y ve su viaje día por día.",
+    "resumen": "Landing bilingüe para cirujanos plásticos, luminosa y llena de fotos: la paciente elige su cirugía, ve el precio total, comprueba cédulas y hospital, y aparta su valoración.",
     "para": "Cirujanas y cirujanos plásticos certificados con pacientes locales y de fuera (Estados Unidos y otras ciudades), que operan en hospital y quieren dejar de contestar precio y viaje uno por uno.",
     "palabras_clave": [
       "cirujano plástico",
@@ -1682,10 +1682,10 @@
         "nombre": "Altamar",
         "nombre_en": "Open sea",
         "fondo": "#031F26",
-        "superficie": "#FFFFFF",
+        "superficie": "#0B4752",
         "tinta": "#E8F8F7",
         "acento": "#5ED3CC",
-        "texto_acento": "#E8F8F7"
+        "texto_acento": "#031F26"
       }
     ],
     "captura_movil": "src/assets/landings/cirugia-plastica/movil.webp",
@@ -1697,7 +1697,7 @@
     "en": {
       "giro": "Plastic surgery",
       "nombre": "Clear water",
-      "resumen": "Bilingual landing for plastic surgeons, bright as clear water: the patient picks a procedure in a photo selector, sees the total price with what is and is not included, checks licenses and hospital (with a photo walkthrough), books a consult in Tijuana time and sees the trip day by day.",
+      "resumen": "Bilingual, photo-rich landing for plastic surgeons: patients pick a procedure, see the total price, check licenses and hospital, and book a consultation.",
       "para": "Board-certified plastic surgeons with local and out-of-town patients (United States and other cities) who operate in a hospital and want to stop answering price and travel one by one.",
       "incluye": [
         "Bilingual: Spanish at / and English at /en/, with hreflang",
