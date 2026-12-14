@@ -44,10 +44,10 @@ export const en: Diccionario = {
     ],
     rotaAccesible:
       'A computer enters your invoices, counts your inventory, books your appointments, builds your reports and reminds who owes you.',
-    sub: 'What someone on your team copies, counts or answers by hand today, we set up to run on its own. Custom systems, apps and landing pages for your business.',
+    sub: 'What you copy, count or answer by hand today, we set up to run on its own.',
     ctaPrincipal: 'Tell us what eats your time',
     ctaSecundario: 'See landing pages',
-    prueba: 'We work with companies in Mexico, the United States and Spain.',
+    prueba: 'Companies in Mexico, the United States and Spain.',
     pausar: 'Pause the animation',
     repetir: 'Show the before again',
   },
@@ -79,16 +79,15 @@ export const en: Diccionario = {
 
   personajes: {
     titulo: 'Who does this in your business?',
-    sub: 'You probably know someone like this. Tap each card to see what changes when a computer does that work.',
+    sub: 'Tap a card to see what changes.',
     hoy: 'Today',
     ahora: 'With Tigemsha',
     verAhora: 'See what changes',
     verAntes: 'See how it was',
     horas: 'hours a month back',
     estimacion: 'Estimate',
-    nota: 'Hours are an estimate based on similar tasks. In your business they may be more or less.',
-    cierre:
-      'Who is the Anita in your business? Tell us which task keeps repeating and we will tell you how to make it run on its own.',
+    nota: 'Hours estimated from similar tasks.',
+    cierre: 'Who is the Anita in your business?',
     cta: 'Tell us what eats your time',
     lista: [
       {
@@ -97,9 +96,9 @@ export const en: Diccionario = {
         puesto: 'Accounting',
         cifra: '200 invoices a month',
         dolor:
-          'Every month she copies invoices from the tax portal into Excel, one by one. One wrong number and the books don’t balance.',
+          'She copies tax invoices into Excel one by one. One typo and the books don’t balance.',
         ahora:
-          'Invoices download from the tax portal and land in her spreadsheet every morning. Anita only checks that everything looks right.',
+          'Invoices land in her spreadsheet every morning. Anita just checks.',
         horas: 12,
         cta: 'I have an Anita',
         mensaje:
@@ -111,9 +110,9 @@ export const en: Diccionario = {
         puesto: 'Inventory',
         cifra: 'Weekly count in a notebook',
         dolor:
-          'He counts boxes with a notebook and finds out a product ran out when a customer asks for it.',
+          'He counts boxes in a notebook and learns something ran out when a customer asks.',
         ahora:
-          'Every sale updates the inventory. When something is running low, Luis gets a WhatsApp alert.',
+          'Every sale updates inventory. When stock runs low, he gets a WhatsApp.',
         horas: 10,
         cta: 'I have a Luis',
         mensaje:
@@ -125,9 +124,9 @@ export const en: Diccionario = {
         puesto: 'Appointments',
         cifra: '80 WhatsApps a day',
         dolor:
-          'She answers messages all day to book, move and confirm appointments. Between one and the next, two clients get double-booked.',
+          'She answers messages all day to book appointments. Two clients get double-booked.',
         ahora:
-          'Your clients pick a time from a link and get their confirmation and reminder on their own. Marta looks after whoever walks in.',
+          'Clients pick a time from a link and get their confirmation on their own.',
         horas: 25,
         cta: 'I have a Marta',
         mensaje:
@@ -139,9 +138,9 @@ export const en: Diccionario = {
         puesto: 'Reports',
         cifra: 'Every Monday, all morning',
         dolor:
-          'He pulls sales from three spreadsheets to build the weekly report. By the time he finishes, it’s lunchtime.',
+          'He pulls sales from three spreadsheets for the weekly report. By then it’s lunchtime.',
         ahora:
-          'On Monday at 8:00 the sales report is already in his inbox, with charts. Jorge comes in to decide, not to copy.',
+          'Monday 8:00: the report is already in his inbox. Jorge comes in to decide, not to copy.',
         horas: 12,
         cta: 'I have a Jorge',
         mensaje:
@@ -154,7 +153,7 @@ export const en: Diccionario = {
     titulo: 'Landing pages ready for your business.',
     tenue: 'A new one every other day.',
     sub: (precio: string, plazo: string) =>
-      `See them working, pick the colors and we publish it with your details in ${plazo}. From ${precio} MXN.`,
+      `See them working and we publish yours with your details in ${plazo}. From ${precio} MXN.`,
     buscarEtiqueta: 'Search templates by type of business',
     placeholder: 'Search a template for your business, e.g. Gym',
     buscar: 'Search',
@@ -168,11 +167,11 @@ export const en: Diccionario = {
     siguiente: 'Next',
     verTodas: (n: number) => `See all landing pages (${n})`,
     vacioTitulo: 'Your business isn’t here? We’ll build it.',
-    vacioTexto: (plazo: string) => `Tell us what business you have and we build it with your details in ${plazo}.`,
-    vacioProxima: (giro: string) => `${giro} is already in line. Ask for it and we will let you know when it’s out.`,
+    vacioTexto: (plazo: string) => `Tell us your business and we build it in ${plazo}.`,
+    vacioProxima: (giro: string) => `${giro} is already in line. Ask for it and we’ll let you know.`,
     vacioCta: 'Request my landing page',
     pideTitulo: 'Your business isn’t here?',
-    pideTexto: 'We build it with your details, your logo and your colors.',
+    pideTexto: 'We build it with your details and colors.',
     pideCta: 'Request my business',
     salePronto: 'Coming soon',
     proximaCta: 'Notify me',
@@ -187,9 +186,9 @@ export const en: Diccionario = {
   landingsPagina: {
     titulo: 'Landing pages for sale',
     descripcion: (precio: string) =>
-      `Landing pages ready for businesses. See them working, try other colors and we publish yours with your details. From ${precio} MXN.`,
+      `Landing pages ready for your business. From ${precio} MXN.`,
     sub: (precio: string) =>
-      `Landing pages ready for businesses. See them working, choose a color scheme and we publish it with your details. From ${precio} MXN.`,
+      `See them working and we publish yours with your details. From ${precio} MXN.`,
     filtros: 'Filter by category',
     todas: 'All',
     orden: 'Sort',
@@ -216,7 +215,7 @@ export const en: Diccionario = {
 
   clientes: {
     titulo: 'Companies we have worked with',
-    sub: 'We work with companies in Mexico, the United States and Spain.',
+    sub: 'Mexico, the United States and Spain.',
     tambien: 'Also: Mares de Papel (Spain) and Soluciones Integrales Silva.',
     pausar: 'Pause the logos',
     marcas: 'Names and logos are trademarks of their owners.',
@@ -224,7 +223,7 @@ export const en: Diccionario = {
 
   redes: {
     titulo: 'Learn with us',
-    sub: 'We post tech tips explained simply, security alerts and humor for developers (in Spanish).',
+    sub: 'Tech tips, security alerts and developer humor (in Spanish).',
     seguirInstagram: 'Follow on Instagram',
     seguirTiktok: 'Follow on TikTok',
     postAria: (tema: string) => `Instagram post: ${tema}`,
@@ -249,38 +248,37 @@ export const en: Diccionario = {
       {
         pregunta: 'Is the code mine?',
         respuesta:
-          'Yes. When you pay, we hand you the source code of your landing page, already with your details, so you can publish it wherever you want. The showcase demo stays on tigemsha.com with a watermark.',
+          'Yes. When you pay, we hand you the source code with your details, to publish wherever you like.',
       },
       {
         pregunta: 'Where is it hosted?',
-        respuesta: `It’s a static site: it works on Netlify, Vercel, Cloudflare Pages or the hosting you already have. If you hire maintenance, from ${mantenimiento} MXN a month, we publish it and keep it online.`,
+        respuesta: `Any static hosting. Or we publish and maintain it, from ${mantenimiento} MXN a month.`,
       },
       {
         pregunta: 'Can I use my own domain?',
         respuesta:
-          'Yes. If you already have a domain, we connect it. If you don’t, we help you register one in your name; the yearly domain fee is paid separately, straight to the registrar.',
+          'Yes. We connect yours, or help you register one in your name (yearly fee is separate).',
       },
       {
         pregunta: 'Can I ask for changes later?',
         respuesta:
-          'Yes. Text, photos, colors, hours, prices and WhatsApp live in a configuration file, so they change without touching the design. New sections or structural changes are quoted separately.',
+          'Yes. Text, photos, colors, hours and prices change without touching the design. New sections are quoted separately.',
       },
       {
         pregunta: 'How long does it take?',
-        respuesta: `${plazo} from when you send us your logo, photos, hours and prices. If something is missing, we tell you what and leave the spaces ready.`,
+        respuesta: `${plazo} from when you send us your logo, photos, hours and prices.`,
       },
     ],
     software: {
       pregunta: 'How do you quote a custom software project?',
       respuesta:
-        'Tell us on WhatsApp which task you want to run on its own and who does it today. With that we send you the scope, timeline and price in writing before we start.',
+        'Tell us on WhatsApp which task to automate and we send scope, timeline and price in writing.',
     },
   },
 
   cierre: {
     titulo: 'Tell us what eats your time',
-    texto:
-      'Message us on WhatsApp. For a landing page, send us the code and your type of business; for anything else, tell us which task keeps repeating in your business and who does it today.',
+    texto: 'Message us on WhatsApp.',
     whatsapp: 'Message on WhatsApp',
     aviso: 'What you send us is only used to help you. Read the',
     avisoEnlace: 'privacy notice',
@@ -328,8 +326,7 @@ export const en: Diccionario = {
     incluye: 'What’s included',
     codigoTuyo: 'The source code, in your name, when you pay',
     tecnica: 'Technical sheet',
-    tecnicaTexto:
-      'Everything that changes from one business to another lives in a configuration file. Adapting it to your business never touches the design.',
+    tecnicaTexto: 'What changes between businesses lives in one configuration file.',
     editable: 'What you can edit',
     datos: 'Technical details',
     peso: 'Page weight',
@@ -343,7 +340,7 @@ export const en: Diccionario = {
     otras: 'Other landing pages',
     cierreTitulo: 'Get it for your business',
     cierreTexto: (codigo: string) =>
-      `Send us a WhatsApp with the code ${codigo}. We tell you what details we need and when it will be ready.`,
+      `Send us a WhatsApp with the code ${codigo}.`,
     barraAria: 'Buy this landing page',
     demoEnEspanol: 'The demo is in Spanish, the way your customers in Mexico see it. We can translate it.',
   },
@@ -355,8 +352,7 @@ export const en: Diccionario = {
     escritorio: 'Desktop',
     abrir: 'Open the demo in a new tab',
     temasTitulo: 'Try it in other colors',
-    temasNota:
-      'Each scheme changes the colors of the live demo. When you buy it you pick one or send us your brand colors.',
+    temasNota: 'Changes the colors of the live demo.',
     cargando: 'Loading the live demo…',
     sinDemo: 'The live demo is coming soon. Meanwhile, see the screenshot.',
     sinDemoTema: (nombre: string) => `The live demo isn’t published yet. ${nombre} is selected.`,

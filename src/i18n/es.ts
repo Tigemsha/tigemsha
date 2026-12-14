@@ -43,10 +43,10 @@ export const es = {
     ],
     rotaAccesible:
       'Una computadora captura tus facturas, cuenta tu inventario, agenda tus citas, arma tus reportes y avisa a quien te debe.',
-    sub: 'Lo que hoy alguien de tu equipo copia, cuenta o contesta a mano, lo dejamos funcionando solo. Sistemas a la medida, apps y landings para tu negocio.',
+    sub: 'Lo que hoy copias, cuentas o contestas a mano, lo dejamos funcionando solo.',
     ctaPrincipal: 'Cuéntanos qué te quita tiempo',
     ctaSecundario: 'Ver landings',
-    prueba: 'Trabajamos con empresas en México, Estados Unidos y España.',
+    prueba: 'Empresas en México, Estados Unidos y España.',
     pausar: 'Pausar la animación',
     repetir: 'Ver el antes otra vez',
   },
@@ -78,16 +78,15 @@ export const es = {
 
   personajes: {
     titulo: '¿Quién hace esto en tu negocio?',
-    sub: 'Seguro conoces a alguien así. Toca cada tarjeta para ver cómo queda cuando ese trabajo lo hace una computadora.',
+    sub: 'Toca una tarjeta para ver cómo queda.',
     hoy: 'Hoy',
     ahora: 'Con Tigemsha',
     verAhora: 'Ver cómo queda',
     verAntes: 'Ver cómo era',
     horas: 'horas al mes de vuelta',
     estimacion: 'Estimación',
-    nota: 'Las horas son una estimación hecha con tareas parecidas. En tu negocio pueden ser más o menos.',
-    cierre:
-      '¿Quién es la Anita de tu negocio? Cuéntanos qué tarea se repite y te decimos cómo dejarla funcionando sola.',
+    nota: 'Horas estimadas con tareas parecidas.',
+    cierre: '¿Quién es la Anita de tu negocio?',
     cta: 'Cuéntanos qué te quita tiempo',
     lista: [
       {
@@ -96,9 +95,9 @@ export const es = {
         puesto: 'Contabilidad',
         cifra: '200 facturas al mes',
         dolor:
-          'Cada mes copia las facturas del SAT a Excel, una por una. Si se equivoca en un número, el cierre no cuadra.',
+          'Copia facturas del SAT a Excel, una por una. Un error y el cierre no cuadra.',
         ahora:
-          'Las facturas se descargan del SAT y llegan solas a su Excel cada mañana. Anita solo revisa que todo esté bien.',
+          'Las facturas llegan solas a su Excel cada mañana. Anita solo revisa.',
         horas: 12,
         cta: 'Tengo una Anita',
         mensaje:
@@ -110,9 +109,9 @@ export const es = {
         puesto: 'Inventario',
         cifra: 'Conteo en libreta cada semana',
         dolor:
-          'Cuenta cajas con una libreta y se entera de que un producto se acabó cuando un cliente lo pide.',
+          'Cuenta cajas en una libreta y se entera de que algo se acabó cuando lo piden.',
         ahora:
-          'Cada venta descuenta del inventario. Cuando algo está por acabarse, a Luis le llega un aviso por WhatsApp.',
+          'Cada venta descuenta inventario. Si algo se acaba, le llega un WhatsApp.',
         horas: 10,
         cta: 'Tengo un Luis',
         mensaje:
@@ -124,9 +123,9 @@ export const es = {
         puesto: 'Citas',
         cifra: '80 WhatsApps al día',
         dolor:
-          'Contesta mensajes todo el día para agendar, mover y confirmar citas. Entre uno y otro, se le cruzan dos clientes.',
+          'Contesta mensajes todo el día para agendar citas. Se le cruzan dos clientes.',
         ahora:
-          'Tus clientes eligen su horario en un enlace y reciben solos su confirmación y su recordatorio. Marta atiende a quien llega.',
+          'Tus clientes eligen horario en un enlace y reciben su confirmación solos.',
         horas: 25,
         cta: 'Tengo una Marta',
         mensaje:
@@ -138,9 +137,9 @@ export const es = {
         puesto: 'Reportes',
         cifra: 'Cada lunes, toda la mañana',
         dolor:
-          'Junta las ventas de tres hojas de cálculo para armar el reporte de la semana. Cuando lo termina, ya es hora de comer.',
+          'Junta ventas de tres hojas para el reporte semanal. Cuando termina, ya es hora de comer.',
         ahora:
-          'El lunes a las 8:00 el reporte de ventas ya está en su correo, con gráficas. Jorge llega a decidir, no a copiar.',
+          'Lunes 8:00: el reporte ya está en su correo. Jorge llega a decidir, no a copiar.',
         horas: 12,
         cta: 'Tengo un Jorge',
         mensaje:
@@ -153,7 +152,7 @@ export const es = {
     titulo: 'Landings listas para tu negocio.',
     tenue: 'Una nueva cada 2 días.',
     sub: (precio: string, plazo: string) =>
-      `Las ves funcionando, eliges colores y la publicamos con tus datos en ${plazo}. Desde ${precio} MXN.`,
+      `Las ves funcionando y la publicamos con tus datos en ${plazo}. Desde ${precio} MXN.`,
     buscarEtiqueta: 'Buscar una plantilla por giro',
     placeholder: 'Busca una plantilla para tu negocio, p. ej. Gimnasio',
     buscar: 'Buscar',
@@ -167,11 +166,11 @@ export const es = {
     siguiente: 'Siguiente',
     verTodas: (n: number) => `Ver todas las landings (${n})`,
     vacioTitulo: '¿No está tu giro? Te la hacemos.',
-    vacioTexto: (plazo: string) => `Dinos qué negocio tienes y la armamos con tus datos en ${plazo}.`,
-    vacioProxima: (giro: string) => `${giro} ya está en la fila. Pídela y te avisamos cuando salga.`,
+    vacioTexto: (plazo: string) => `Dinos tu negocio y la armamos en ${plazo}.`,
+    vacioProxima: (giro: string) => `${giro} ya está en la fila. Pídela y te avisamos.`,
     vacioCta: 'Pedir mi landing',
     pideTitulo: '¿No está tu giro?',
-    pideTexto: 'Te la hacemos con tus datos, tu logo y tus colores.',
+    pideTexto: 'Te la hacemos con tus datos y colores.',
     pideCta: 'Pedir mi giro',
     salePronto: 'Sale pronto',
     proximaCta: 'Avísame',
@@ -186,9 +185,9 @@ export const es = {
   landingsPagina: {
     titulo: 'Landings a la venta',
     descripcion: (precio: string) =>
-      `Landings listas para negocios. Míralas funcionando, pruébalas con otros colores y la publicamos con tus datos. Desde ${precio} MXN.`,
+      `Landings listas para tu negocio. Desde ${precio} MXN.`,
     sub: (precio: string) =>
-      `Landings listas para negocios. Las ves funcionando, eliges la combinación de color y la publicamos con tus datos. Desde ${precio} MXN.`,
+      `Míralas funcionando y la publicamos con tus datos. Desde ${precio} MXN.`,
     filtros: 'Filtrar por familia',
     todas: 'Todas',
     orden: 'Ordenar',
@@ -213,7 +212,7 @@ export const es = {
 
   clientes: {
     titulo: 'Empresas con las que hemos trabajado',
-    sub: 'Trabajamos con empresas en México, Estados Unidos y España.',
+    sub: 'México, Estados Unidos y España.',
     tambien: 'También: Mares de Papel (España) y Soluciones Integrales Silva.',
     pausar: 'Pausar los logos',
     marcas: 'Los nombres y logos son marcas de sus dueños.',
@@ -221,7 +220,7 @@ export const es = {
 
   redes: {
     titulo: 'Aprende con nosotros',
-    sub: 'Subimos tips de tecnología explicados fácil, alertas de seguridad y humor para devs.',
+    sub: 'Tips de tecnología, alertas de seguridad y humor para devs.',
     seguirInstagram: 'Seguir en Instagram',
     seguirTiktok: 'Seguir en TikTok',
     postAria: (tema: string) => `Post de Instagram: ${tema}`,
@@ -246,40 +245,39 @@ export const es = {
       {
         pregunta: '¿El código es mío?',
         respuesta:
-          'Sí. Al pagar te entregamos el código fuente de tu landing, ya con tus datos, para que la publiques donde quieras. La demo de la vitrina se queda en tigemsha.com con marca de agua.',
+          'Sí. Al pagar te entregamos el código fuente, ya con tus datos, para publicarlo donde quieras.',
       },
       {
         pregunta: '¿Dónde se aloja?',
-        respuesta: `Es un sitio estático: funciona en Netlify, Vercel, Cloudflare Pages o en el hosting que ya tengas. Si contratas el mantenimiento, desde ${mantenimiento} MXN al mes, nosotros la publicamos y la mantenemos en línea.`,
+        respuesta: `En cualquier hosting estático. O la publicamos y mantenemos nosotros, desde ${mantenimiento} MXN al mes.`,
       },
       {
         pregunta: '¿Puedo usar mi dominio?',
         respuesta:
-          'Sí. Si ya tienes dominio, lo conectamos. Si no tienes, te ayudamos a registrarlo a tu nombre; el costo anual del dominio se paga aparte, directo al registrador.',
+          'Sí. Lo conectamos, o te ayudamos a registrar uno a tu nombre (el costo anual va aparte).',
       },
       {
         pregunta: '¿Puedo pedir cambios después?',
         respuesta:
-          'Sí. Textos, fotos, colores, horarios, precios y WhatsApp viven en un archivo de configuración, así que se cambian sin tocar el diseño. Los cambios de estructura o secciones nuevas se cotizan aparte.',
+          'Sí. Textos, fotos, colores, horarios y precios se cambian sin tocar el diseño. Secciones nuevas se cotizan aparte.',
       },
       {
         pregunta: '¿Cuánto tarda?',
-        respuesta: `${plazo} desde que nos mandas tu logo, fotos, horarios y precios. Si te falta algo, te decimos qué y te dejamos los espacios listos.`,
+        respuesta: `${plazo} desde que nos mandas tu logo, fotos, horarios y precios.`,
       },
     ],
     software: {
       pregunta: '¿Cómo cotizan un proyecto de software a medida?',
       respuesta:
-        'Nos cuentas por WhatsApp qué tarea quieres que se haga sola y quién la hace hoy. Con eso te proponemos el alcance, el plazo y el precio por escrito antes de empezar.',
+        'Nos cuentas por WhatsApp qué tarea quieres automatizar y te mandamos alcance, plazo y precio por escrito.',
     },
   },
 
   cierre: {
     titulo: 'Cuéntanos qué te quita tiempo',
-    texto:
-      'Escríbenos por WhatsApp. Si es una landing, dinos el código y tu giro; si es otra cosa, cuéntanos qué tarea se repite en tu negocio y quién la hace hoy.',
+    texto: 'Escríbenos por WhatsApp.',
     whatsapp: 'Escribir por WhatsApp',
-    aviso: 'Lo que nos mandes se usa solo para atenderte. Lee el',
+    aviso: 'Lee el',
     avisoEnlace: 'aviso de privacidad',
   },
 
@@ -325,8 +323,7 @@ export const es = {
     incluye: 'Qué incluye',
     codigoTuyo: 'El código fuente, a tu nombre, al pagar',
     tecnica: 'Ficha técnica',
-    tecnicaTexto:
-      'Todo lo que cambia de un negocio a otro vive en un archivo de configuración. Para adaptarla a tu negocio no se toca el diseño.',
+    tecnicaTexto: 'Lo que cambia de un negocio a otro vive en un archivo de configuración.',
     editable: 'Qué se puede editar',
     datos: 'Datos técnicos',
     peso: 'Peso de la página',
@@ -340,7 +337,7 @@ export const es = {
     otras: 'Otras landings',
     cierreTitulo: 'Pídela para tu negocio',
     cierreTexto: (codigo: string) =>
-      `Mándanos un WhatsApp con el código ${codigo}. Te decimos qué datos necesitamos y cuándo queda lista.`,
+      `Mándanos un WhatsApp con el código ${codigo}.`,
     barraAria: 'Comprar esta landing',
     demoEnEspanol: 'La demo está en español, como la recibe tu cliente en México.',
   },
@@ -352,8 +349,7 @@ export const es = {
     escritorio: 'Escritorio',
     abrir: 'Abrir la demo en otra pestaña',
     temasTitulo: 'Pruébala con otros colores',
-    temasNota:
-      'Cada combinación cambia los colores de la demo en vivo. Al comprarla eliges una o nos pides los colores de tu marca.',
+    temasNota: 'Cambia los colores de la demo en vivo.',
     cargando: 'Cargando la demo en vivo…',
     sinDemo: 'La demo en vivo se publica pronto. Mientras, mira la captura.',
     sinDemoTema: (nombre: string) => `La demo en vivo todavía no está publicada. ${nombre} queda elegido.`,

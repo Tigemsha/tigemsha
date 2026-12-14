@@ -170,10 +170,9 @@ const filasVentas = [
 
 export const textos: Record<Idioma, Textos> = {
   es: {
-    titulo: 'Software a la medida, contado con tu negocio.',
+    titulo: 'Software a la medida.',
     tituloTenue: 'Cuatro historias que tal vez te suenan.',
-    intro:
-      'No necesitas saber de tecnología. Te contamos qué le pasa a alguien como tú, qué haríamos y cómo se ve funcionando.',
+    intro: 'Qué le pasa a alguien como tú y cómo se ve resuelto.',
     indice: 'Servicios',
     indiceCorto: ['Automatización', 'Apps web', 'Apps móviles', 'Sitios y landings'],
     ejemplo: 'Ejemplo',
@@ -186,17 +185,15 @@ export const textos: Record<Idioma, Textos> = {
       historia: {
         nombre: 'Anita',
         resto:
-          ' lleva la administración de una distribuidora. Cada mes copia 200 facturas del SAT a Excel, renglón por renglón, y cada lunes llega a las 8 a armar con ellas el reporte de ventas que le manda al dueño por WhatsApp. Se le va la mañana entera, y si se equivoca en una celda nadie lo nota hasta fin de mes.',
+          ' copia 200 facturas del SAT a Excel cada mes y arma a mano el reporte de ventas cada lunes. Se le va la mañana, y un error nadie lo nota hasta fin de mes.',
       },
       solucion: {
         entrada: 'Lo que hacemos:',
         texto:
-          ' le enseñamos a una computadora a hacer ese mismo trabajo, sola y sin errores. Las ventas se guardan en un archivo ordenado que nunca se pierde; eso es una base de datos. Cada lunes a las 8:00 se arma el reporte en PDF y te llega un WhatsApp. Anita usa esa mañana para cobrar.',
+          ' una computadora hace ese trabajo, sola y sin errores. Cada lunes a las 8:00 te llega el reporte en PDF por WhatsApp.',
       },
-      tambien:
-        'Lo mismo sirve para los recordatorios de cobranza, el corte de caja o el conteo de inventario de cada semana.',
       pregunta: '¿Te pasa esto?',
-      pista: 'Cuéntanos qué tarea se repite en tu negocio y te decimos si una computadora la puede hacer sola.',
+      pista: 'Cuéntanos qué tarea se repite en tu negocio.',
       boton: 'Escríbenos por WhatsApp',
       mensaje:
         'Hola, vi la historia de Anita en tigemsha.com. Quiero que una tarea de mi negocio se haga sola. La tarea es: ',
@@ -241,16 +238,15 @@ export const textos: Record<Idioma, Textos> = {
       historia: {
         nombre: 'Luis',
         resto:
-          ' tiene una tlapalería con dos sucursales. Su inventario vive en una libreta y en la memoria del encargado: se entera de que se acabó el cemento cuando un cliente lo pide. Y sus clientes grandes le marcan todo el día para preguntar si su pedido ya salió.',
+          ' tiene una tlapalería con dos sucursales. Su inventario vive en una libreta: se entera de que se acabó el cemento cuando lo piden. Y sus clientes le marcan todo el día para saber si su pedido ya salió.',
       },
       solucion: {
         entrada: 'Lo que hacemos:',
         texto:
-          ' un sistema a tu medida que se abre en la computadora o en el celular. Ves tu inventario al momento y te avisa cuando algo se está acabando; tus clientes revisan solos cómo va su pedido; en el mostrador cobras y el inventario se descuenta solo.',
+          ' un sistema que se abre en el navegador. Ves tu inventario al momento, tus clientes revisan solos su pedido y al cobrar el inventario se descuenta solo.',
       },
-      tambien: 'También hacemos agendas, cotizadores, control de rutas y tableros para el dueño.',
       pregunta: '¿Te pasa esto?',
-      pista: 'Cuéntanos cómo llevas hoy tu inventario, tus pedidos o tu caja.',
+      pista: 'Cuéntanos cómo llevas hoy tu inventario o tus pedidos.',
       boton: 'Escríbenos por WhatsApp',
       mensaje:
         'Hola, vi los ejemplos de apps web en tigemsha.com. Quiero un sistema para mi negocio. Hoy lo llevo en: ',
@@ -344,12 +340,12 @@ export const textos: Record<Idioma, Textos> = {
       historia: {
         nombre: 'Marta',
         resto:
-          ' tiene una estética. Contesta 80 WhatsApps al día, casi todos para preguntar si hay lugar el sábado, y entre mensaje y mensaje se le pasa anotar citas. Además, sus clientas frecuentes siempre pierden la tarjeta de sellos de cartón.',
+          ' tiene una estética. Contesta 80 WhatsApps al día, casi todos para preguntar si hay lugar el sábado, y sus clientas siempre pierden la tarjeta de sellos.',
       },
       solucion: {
         entrada: 'Lo que hacemos:',
         texto:
-          ' una app con el nombre de tu negocio, para iPhone y Android. Tus clientas apartan su cita y les llega la confirmación; juntan puntos sin tarjeta de papel; y si vendes a domicilio, ven en el mapa por dónde va su pedido. Tú dejas de contestar lo mismo todo el día.',
+          ' una app con tu nombre, para iPhone y Android. Tus clientas apartan cita, juntan puntos y ven por dónde va su pedido. Tú dejas de contestar lo mismo todo el día.',
       },
       pregunta: '¿Te pasa esto?',
       pista: 'Cuéntanos qué te preguntan tus clientes todos los días.',
@@ -421,12 +417,12 @@ export const textos: Record<Idioma, Textos> = {
       historia: {
         nombre: 'Pepe',
         resto:
-          ' abrió su gimnasio hace un año. Quien lo busca en internet solo encuentra una página de Facebook sin precios ni horarios, y los interesados terminan inscribiéndose en el de la otra cuadra.',
+          ' abrió su gimnasio hace un año. En internet solo hay una página de Facebook sin precios ni horarios, y los interesados se inscriben en el de la otra cuadra.',
       },
       solucion: {
         entrada: 'Lo que hacemos:',
         texto:
-          ' una landing lista para tu negocio, desde $2,500 MXN. Es una página que abre rápido en el celular, con tus precios, tu horario, cómo llegar y un botón que abre WhatsApp. Publicamos una nueva cada 2 días para un giro distinto, y la ves funcionando antes de pagar.',
+          ' una landing lista, desde $2,500 MXN: abre rápido en el celular, con tus precios, horario y un botón de WhatsApp. La ves funcionando antes de pagar.',
       },
       pregunta: '¿Te pasa esto?',
       pista: 'Elige una de la vitrina o pídenos la de tu giro.',
@@ -464,7 +460,7 @@ export const textos: Record<Idioma, Textos> = {
   },
 
   en: {
-    titulo: 'Custom software, told through your business.',
+    titulo: 'Custom software.',
     tituloTenue: 'Four stories that may sound familiar.',
     intro:
       'You don’t need to know anything about technology. We tell you what happens to someone like you, what we’d build, and how it looks working.',
@@ -480,17 +476,15 @@ export const textos: Record<Idioma, Textos> = {
       historia: {
         nombre: 'Anita',
         resto:
-          ' runs the office at a wholesale distributor. Every month she copies 200 tax invoices into a spreadsheet, row by row, and every Monday at 8 she uses them to build the sales report she sends the owner on WhatsApp. It takes her whole morning, and if she mistypes a cell nobody notices until the end of the month.',
+          ' copies 200 tax invoices into a spreadsheet every month and builds the sales report by hand every Monday. It eats her morning, and a typo goes unnoticed until month end.',
       },
       solucion: {
         entrada: 'What we do:',
         texto:
-          ' we teach a computer to do that same work, on its own and without mistakes. Sales are saved in an organized file that never gets lost; that’s what a database is. Every Monday at 8:00 the report is built as a PDF and you get a WhatsApp message. Anita spends that morning collecting payments.',
+          ' a computer does that work, on its own and without mistakes. Every Monday at 8:00 the PDF report reaches you on WhatsApp.',
       },
-      tambien:
-        'The same works for payment reminders, the end-of-day cash count or the weekly stock count.',
       pregunta: 'Sound familiar?',
-      pista: 'Tell us which task repeats in your business and we’ll tell you whether a computer can do it on its own.',
+      pista: 'Tell us which task repeats in your business.',
       boton: 'Message us on WhatsApp',
       mensaje:
         'Hi, I saw Anita’s story on tigemsha.com. I’d like a task in my business to run on its own. The task is: ',
@@ -535,16 +529,15 @@ export const textos: Record<Idioma, Textos> = {
       historia: {
         nombre: 'Luis',
         resto:
-          ' owns a hardware store with two locations. His inventory lives in a notebook and in his manager’s head: he finds out the cement ran out when a customer asks for it. And his big customers call all day to ask whether their order has shipped.',
+          ' owns a hardware store with two locations. His inventory lives in a notebook: he learns the cement ran out when a customer asks. And customers call all day to ask if their order shipped.',
       },
       solucion: {
         entrada: 'What we do:',
         texto:
-          ' a system made to measure that opens on a computer or a phone. You see your stock at a glance and it warns you when something is running low; customers check their own order status; at the counter you ring up sales and the stock updates itself.',
+          ' a system that opens in the browser. You see your stock at a glance, customers check their own order, and sales update the stock by themselves.',
       },
-      tambien: 'We also build schedulers, quote builders, route tracking and dashboards for owners.',
       pregunta: 'Sound familiar?',
-      pista: 'Tell us how you keep track of inventory, orders or sales today.',
+      pista: 'Tell us how you track inventory or orders today.',
       boton: 'Message us on WhatsApp',
       mensaje:
         'Hi, I saw the web app examples on tigemsha.com. I’d like a system for my business. Today I keep track of it with: ',
@@ -638,12 +631,12 @@ export const textos: Record<Idioma, Textos> = {
       historia: {
         nombre: 'Marta',
         resto:
-          ' runs a beauty salon. She answers 80 WhatsApp messages a day, most of them asking whether there’s an opening on Saturday, and between messages she forgets to write appointments down. On top of that, her regulars keep losing their paper punch cards.',
+          ' runs a beauty salon. She answers 80 WhatsApp messages a day, mostly asking if there’s an opening Saturday, and her regulars keep losing their punch cards.',
       },
       solucion: {
         entrada: 'What we do:',
         texto:
-          ' an app with your business’s name, for iPhone and Android. Customers book their appointment and get a confirmation; they collect points without a paper card; and if you deliver, they see on a map where their order is. You stop answering the same questions all day.',
+          ' an app with your name, for iPhone and Android. Customers book, collect points and track their order. You stop answering the same questions all day.',
       },
       pregunta: 'Sound familiar?',
       pista: 'Tell us what your customers ask you every day.',
@@ -715,12 +708,12 @@ export const textos: Record<Idioma, Textos> = {
       historia: {
         nombre: 'Pepe',
         resto:
-          ' opened his gym a year ago. Anyone who looks him up online only finds a Facebook page with no prices or hours, and interested people end up joining the gym down the street.',
+          ' opened his gym a year ago. Online there’s only a Facebook page with no prices or hours, and people join the gym down the street.',
       },
       solucion: {
         entrada: 'What we do:',
         texto:
-          ' a landing page ready for your business, from $2,500 MXN. It’s a page that loads fast on a phone, with your prices, your hours, directions and a button that opens WhatsApp. We publish a new one every other day for a different kind of business, and you see it working before you pay.',
+          ' a ready landing page, from $2,500 MXN: fast on phones, with your prices, hours and a WhatsApp button. You see it working before you pay.',
       },
       pregunta: 'Sound familiar?',
       pista: 'Pick one from the showcase or ask us for one for your kind of business.',
