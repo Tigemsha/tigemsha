@@ -1599,11 +1599,11 @@
     "codigo": "TGM-011",
     "slug": "cirugia-plastica",
     "giro": "Cirugía plástica",
-    "nombre": "La carpeta",
-    "fecha": "2026-12-12",
+    "nombre": "Agua clara",
+    "fecha": "2026-12-14",
     "precio_desde": 3500,
     "mantenimiento_mes": 400,
-    "resumen": "Landing bilingüe para cirujanos plásticos: la paciente elige su cirugía, ve el precio total con lo que incluye, comprueba cédulas y hospital, y aparta su valoración en hora de Tijuana.",
+    "resumen": "Landing bilingüe para cirujanos plásticos, luminosa como agua clara: la paciente elige su cirugía en un selector con fotos, ve el precio total con lo que incluye y lo que no, comprueba cédulas y hospital (con recorrido en fotos), aparta su valoración en hora de Tijuana y ve su viaje día por día.",
     "para": "Cirujanas y cirujanos plásticos certificados con pacientes locales y de fuera (Estados Unidos y otras ciudades), que operan en hospital y quieren dejar de contestar precio y viaje uno por uno.",
     "palabras_clave": [
       "cirujano plástico",
@@ -1626,10 +1626,10 @@
     ],
     "incluye": [
       "Bilingüe: español en / e inglés en /en/, con hreflang",
-      "Precio total por cirugía con lo que incluye y lo que no",
+      "Selector visual de cirugías con precio total, lo que incluye y lo que no",
       "Cédulas, consejo y licencia del hospital con cómo comprobarlos",
+      "Recorrido del hospital, viaje día por día y hospedaje en fotos",
       "Agenda de valoración en hora de Tijuana con tu hora local",
-      "Plan de viaje día por día con fechas",
       "Portal de paciente de ejemplo",
       "Cada botón manda su WhatsApp ya escrito",
       "Avisos que se quitan solos el día que terminan",
@@ -1645,66 +1645,66 @@
     ],
     "familia": "salud",
     "plazo": "3 a 5 días hábiles",
-    "tema_por_defecto": "almendro",
+    "tema_por_defecto": "bahia",
     "temas": [
       {
-        "id": "almendro",
-        "nombre": "Almendro",
-        "fondo": "#F5F6F2",
+        "id": "bahia",
+        "nombre": "Bahía",
+        "nombre_en": "Bay",
+        "fondo": "#F3FAF9",
         "superficie": "#FFFFFF",
-        "tinta": "#15221C",
-        "acento": "#1F3A2E",
-        "texto_acento": "#F5F6F2",
-        "nombre_en": "Almond green"
+        "tinta": "#072A30",
+        "acento": "#45C4BE",
+        "texto_acento": "#072A30"
       },
       {
-        "id": "manila",
-        "nombre": "Manila",
-        "fondo": "#F7F7F4",
+        "id": "marea",
+        "nombre": "Marea",
+        "nombre_en": "Tide",
+        "fondo": "#F1F8F8",
         "superficie": "#FFFFFF",
-        "tinta": "#1B201D",
-        "acento": "#25302A",
-        "texto_acento": "#F7F7F4",
-        "nombre_en": "Manila folder"
+        "tinta": "#062126",
+        "acento": "#14A7A6",
+        "texto_acento": "#062126"
       },
       {
-        "id": "humo",
-        "nombre": "Humo",
-        "fondo": "#F4F4F2",
+        "id": "espuma",
+        "nombre": "Espuma",
+        "nombre_en": "Sea foam",
+        "fondo": "#FFFFFF",
         "superficie": "#FFFFFF",
-        "tinta": "#1C1E1D",
-        "acento": "#353836",
-        "texto_acento": "#F4F4F2",
-        "nombre_en": "Smoke"
+        "tinta": "#072A30",
+        "acento": "#D9F0EE",
+        "texto_acento": "#072A30"
       },
       {
-        "id": "medianoche",
-        "nombre": "Medianoche",
-        "fondo": "#16201B",
-        "superficie": "#1D2923",
-        "tinta": "#E7ECE8",
-        "acento": "#CFE1D5",
-        "texto_acento": "#0F1A15",
-        "nombre_en": "Midnight"
+        "id": "altamar",
+        "nombre": "Altamar",
+        "nombre_en": "Open sea",
+        "fondo": "#031F26",
+        "superficie": "#FFFFFF",
+        "tinta": "#E8F8F7",
+        "acento": "#5ED3CC",
+        "texto_acento": "#E8F8F7"
       }
     ],
     "captura_movil": "src/assets/landings/cirugia-plastica/movil.webp",
     "captura_escritorio": "src/assets/landings/cirugia-plastica/escritorio.webp",
     "ficha_tecnica": {
-      "peso_kb": 93,
+      "peso_kb": 302,
       "lighthouse_movil": 100
     },
     "en": {
       "giro": "Plastic surgery",
-      "nombre": "The folder",
-      "resumen": "Bilingual landing for plastic surgeons: patients pick a procedure, see the total price with what is included, check credentials and hospital, and book in Tijuana time.",
+      "nombre": "Clear water",
+      "resumen": "Bilingual landing for plastic surgeons, bright as clear water: the patient picks a procedure in a photo selector, sees the total price with what is and is not included, checks licenses and hospital (with a photo walkthrough), books a consult in Tijuana time and sees the trip day by day.",
       "para": "Board-certified plastic surgeons with local and out-of-town patients (United States and other cities) who operate in a hospital and want to stop answering price and travel one by one.",
       "incluye": [
         "Bilingual: Spanish at / and English at /en/, with hreflang",
-        "Total price per procedure with what is and is not included",
+        "Photo procedure selector with total price and what is and is not included",
         "Licenses, board and hospital license with how to check them",
+        "Hospital walkthrough, day-by-day trip and lodging in photos",
         "Consult booking in Tijuana time with your local time",
-        "Trip plan day by day with dates",
         "Example patient portal",
         "Every button sends a pre-written WhatsApp",
         "Notices that remove themselves when they end",
@@ -1717,6 +1717,22 @@
         "Example trip dates and check-ins",
         "Spanish and English copy",
         "Photos, colors and theme"
+      ],
+      "secciones": [
+        "Monthly notices and sticky header: Procedures · Safety · Step by step",
+        "Full-bleed hero with a clear-water plate and a photo stream",
+        "Choose your surgery: photo selector of seven procedures",
+        "What it costs in total: receipt with balance, included and not included",
+        "Who operates on you: licenses with a Copy button",
+        "Where we operate: reveal photo and hospital walkthrough",
+        "When you get home",
+        "Your consult, step by step, with booking",
+        "Your trip, day by day, in photos",
+        "Where you recover: lodging mosaic and gallery",
+        "Before you decide, ask this",
+        "Your surgery on your phone (portal)",
+        "Getting to Zona Río, with a route sketch",
+        "Closing with ocean video and footer"
       ],
       "palabras_clave": [
         "plastic surgeon",
@@ -1732,8 +1748,7 @@
         "medical travel",
         "board certified",
         "patient portal"
-      ],
-      "plazo": "3 to 5 business days"
+      ]
     }
   }
 ]
