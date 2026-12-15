@@ -1444,24 +1444,24 @@
     "codigo": "TGM-010",
     "slug": "nutriologos",
     "giro": "Nutriólogos y consultorios de nutrición",
-    "nombre": "La mesa puesta",
+    "nombre": "Plato por plato",
     "familia": "salud",
     "fecha": "2026-12-10",
     "precio_desde": 3500,
     "mantenimiento_mes": 400,
-    "resumen": "Landing para nutriólogos: la carta del hero contesta lo que el paciente pregunta antes de escribir, elige su caso, ve cuánto cuesta y manda su cita armada por WhatsApp, en consultorio o en línea.",
+    "resumen": "Landing para nutriólogos contada con el scroll: fotos a pantalla completa, un día de comida plato por plato y precios grandes. El paciente elige su caso, ve cuánto cuesta y agenda por WhatsApp.",
     "para": "Nutriólogas y nutriólogos con consultorio o en línea (comer mejor, bajar de peso, deporte, diabetes, embarazo y niñez), con primera consulta, seguimientos y paquetes.",
     "incluye": [
       "La carta del hero: seis preguntas que el paciente hace antes de escribir, contestadas y con su sección a un toque",
       "Selector \"¿Qué quieres lograr?\" con siete casos: cada uno dice cómo trabajamos, cuántas consultas y cuánto cuesta, y arma el WhatsApp con su motivo",
       "Precios con IVA de primera consulta, seguimiento y paquetes, con precio por consulta y sin cobros automáticos",
-      "Un día de comida mexicana de ejemplo con sus cambios, y la primera consulta en cuatro pasos con lo que hay que llevar",
+      "Un día de comida de ejemplo con comida mexicana y sus cambios; la primera consulta en cuatro pasos y qué llevar",
       "Agenda con horas libres en consultorio o en línea: el carnet junta motivo, día, hora, lugar y precio en un solo mensaje",
       "Consulta en línea explicada en tres pasos, con lo que se necesita",
       "Nutriólogos con cédula profesional e institución a la vista",
       "Promociones que caducan solas y avisos de días cerrados en una sola lista",
       "Demo funcional del portal del paciente: menú de la semana, lista del súper, próxima cita, consultas que quedan y recibos (conectarlo a tu sistema se cotiza aparte)",
-      "Funciona sin JavaScript, con letra de 16 px o más, botones grandes y cuatro temas de color"
+      "Movimiento con el scroll (parallax, fotos que se abren, cifras que se cuentan, el día que se sirve) que se apaga con \"reducir movimiento\"; funciona sin JavaScript, con letra de 16 px o más, botones grandes y cuatro temas de color"
     ],
     "editable": [
       "Nombre, logo, colonia y fotos",
@@ -1496,47 +1496,47 @@
       "García Ginerés"
     ],
     "plazo": "3 a 5 días hábiles",
-    "tema_por_defecto": "anil",
+    "tema_por_defecto": "lima",
     "temas": [
       {
-        "id": "anil",
-        "nombre": "Añil",
-        "fondo": "#EEF0F3",
-        "superficie": "#FBFCFD",
-        "tinta": "#18213F",
-        "acento": "#263C88",
-        "texto_acento": "#F7F4EE",
-        "nombre_en": "Indigo"
+        "id": "lima",
+        "nombre": "Lima",
+        "nombre_en": "Lime",
+        "fondo": "#F3F0E7",
+        "superficie": "#FFFDF7",
+        "tinta": "#121710",
+        "acento": "#23431A",
+        "texto_acento": "#F6F3EA"
       },
       {
-        "id": "puerta",
-        "nombre": "Puerta verde",
-        "fondo": "#EEF1EF",
-        "superficie": "#FBFCFB",
-        "tinta": "#16261E",
-        "acento": "#1F4634",
-        "texto_acento": "#F5F2EA",
-        "nombre_en": "Green door"
+        "id": "jamaica",
+        "nombre": "Jamaica",
+        "nombre_en": "Hibiscus",
+        "fondo": "#F6EEEB",
+        "superficie": "#FFFAF8",
+        "tinta": "#230F12",
+        "acento": "#8C1537",
+        "texto_acento": "#FFF5F2"
       },
       {
-        "id": "piedra",
-        "nombre": "Piedra",
-        "fondo": "#EDEEEF",
-        "superficie": "#FBFBFC",
-        "tinta": "#1D2024",
-        "acento": "#2C3036",
-        "texto_acento": "#F6F4F0",
-        "nombre_en": "Stone"
+        "id": "mamey",
+        "nombre": "Mamey",
+        "nombre_en": "Mamey",
+        "fondo": "#F5EDE3",
+        "superficie": "#FFFAF3",
+        "tinta": "#24160D",
+        "acento": "#9A3512",
+        "texto_acento": "#FFF6EE"
       },
       {
         "id": "sobremesa",
         "nombre": "Sobremesa",
-        "fondo": "#151618",
-        "superficie": "#1E2023",
-        "tinta": "#EFEEEB",
-        "acento": "#F29462",
-        "texto_acento": "#1A1B1E",
-        "nombre_en": "After dinner"
+        "nombre_en": "After dinner",
+        "fondo": "#0E120C",
+        "superficie": "#171C13",
+        "tinta": "#EEF0E6",
+        "acento": "#C8F169",
+        "texto_acento": "#11170E"
       }
     ],
     "captura_movil": "src/assets/landings/nutriologos/movil.webp",
@@ -1547,20 +1547,20 @@
     },
     "en": {
       "giro": "Nutritionists and nutrition practices",
-      "nombre": "The table is set",
-      "resumen": "Landing page for nutritionists: the hero menu answers what patients ask before writing, they pick their goal, see the price and send the whole booking by WhatsApp, at the practice or online.",
+      "nombre": "Plate by plate",
+      "resumen": "Landing page for nutritionists told through scrolling: full-screen photos, a day of meals served plate by plate and big prices. Patients pick their goal, see the price and book by WhatsApp.",
       "para": "Nutritionists with a practice or online (eating better, weight loss, sports, diabetes, pregnancy and children), with a first visit, follow-ups and packs.",
       "incluye": [
         "The hero menu: six questions patients ask before writing, answered and one tap from their section",
         "\"What do you want to achieve?\" selector with seven goals: each says how we work, how many visits and the price, and writes the WhatsApp with that goal",
         "Prices with VAT for the first visit, follow-ups and packs, with the price per visit and no automatic charges",
-        "A sample day of Mexican meals with swaps, and the first visit in four steps with what to bring",
+        "A sample day of Mexican meals with swaps; the first visit in four steps and what to bring",
         "Open times at the practice or online: the visit card gathers goal, day, time, place and price in one message",
         "Online visits explained in three steps, with what you need",
         "Nutritionists with their professional licence and school shown",
         "Offers that expire on their own and closed-day notices from a single list",
         "Working demo of the patient portal: weekly menu, grocery list, next visit, visits left and receipts (connecting it to your system is quoted separately)",
-        "Works without JavaScript, with 16 px or larger text, big buttons and four color themes"
+        "Scroll motion (parallax, photos that open, counting figures, the day being served) that turns off with \"reduce motion\"; works without JavaScript, with 16 px or larger text, big buttons and four color themes"
       ],
       "editable": [
         "Name, logo, neighborhood and photos",
@@ -1575,6 +1575,20 @@
         "Hours and directions",
         "Colors and theme",
         "Legal name, health officer and privacy notice"
+      ],
+      "secciones": [
+        "Top bar: a floating pill with the name during the hero, then \"You are at\" with the section, open now, Call and My portal; on phones, a floating bottom bar with Menu, Call and WhatsApp that hides in the hero and the footer",
+        "Full-screen hero: \"Eat well, with a plan\" over a bowl of green pozole; the title rises word by word and the photo zooms as you scroll. Below, The menu: six usual questions (my case, price, will they scold me, any time this week, online, who treats me) in big cards with their answer and section",
+        "What do you want to achieve?: seven goals with photos (eat better, lose weight, sports, diabetes, pregnancy, children, my doctor sent me); each opens a big card with a photo, how we work, visits, price and the WhatsApp with that goal",
+        "What it costs (dark): a market strip with parallax and huge figures that count up; first visit, follow-up and online at the same price, packs with price per visit, VAT included, invoice, no automatic charges and supplements are not required",
+        "Your favorite food fits too: a sample day told by scrolling; each meal's plate is served opening in a circle and a sun travels the day's arc (chilaquiles, yogurt, fish and nopales), with two swaps per meal",
+        "Your first visit, no scolding: four steps joined by a line that draws as you scroll (we only measure if you want), a photo that opens like a window next to \"Nobody scolds you here\", what to bring and other questions",
+        "Booking (dark): at the practice or online, open days and times as big buttons; the ticket gathers goal, day, time, place and price in the WhatsApp; days with other hours apart",
+        "From home too: the online visit in three steps, with a price badge on the photo, what you need and consent with your data protected",
+        "Who treats you: big portraits with professional licence, school, what they treat, their days and their WhatsApp button",
+        "Your plan on your phone (dark): a phone that rises and straightens as you scroll, with five portal screens (weekly menu, grocery list, next visit, visits left and receipts) and the demo to try it",
+        "Current offers with photos and upcoming ones that switch on and off on their own; December closed-day notices at the top of the page",
+        "Directions: the street full-bleed with the address card on top (hours, parking, ground floor with no steps, Maps and Waze); full-screen closing \"Shall we start this week?\" and footer with licences and privacy notice"
       ],
       "palabras_clave": [
         "nutritionist",
@@ -1591,19 +1605,18 @@
         "child nutrition",
         "professional licence",
         "patient portal"
-      ],
-      "plazo": "3 to 5 business days"
+      ]
     }
   },
   {
     "codigo": "TGM-011",
     "slug": "cirugia-plastica",
     "giro": "Cirugía plástica",
-    "nombre": "Agua clara",
+    "nombre": "Porcelana",
     "fecha": "2026-12-14",
     "precio_desde": 3500,
     "mantenimiento_mes": 400,
-    "resumen": "Landing bilingüe para cirujanos plásticos, luminosa y llena de fotos: la paciente elige su cirugía, ve el precio total, comprueba cédulas y hospital, y aparta su valoración.",
+    "resumen": "Landing bilingüe para cirujanos plásticos, una sala de exhibición que se abre al hacer scroll: la paciente elige su cirugía, ve el precio total, comprueba cédulas y hospital y aparta su valoración.",
     "para": "Cirujanas y cirujanos plásticos certificados con pacientes locales y de fuera (Estados Unidos y otras ciudades), que operan en hospital y quieren dejar de contestar precio y viaje uno por uno.",
     "palabras_clave": [
       "cirujano plástico",
@@ -1645,47 +1658,47 @@
     ],
     "familia": "salud",
     "plazo": "3 a 5 días hábiles",
-    "tema_por_defecto": "bahia",
+    "tema_por_defecto": "porcelana",
     "temas": [
       {
-        "id": "bahia",
-        "nombre": "Bahía",
-        "nombre_en": "Bay",
-        "fondo": "#F3FAF9",
+        "id": "porcelana",
+        "nombre": "Porcelana",
+        "nombre_en": "Porcelain",
+        "fondo": "#F6F3EE",
         "superficie": "#FFFFFF",
-        "tinta": "#072A30",
-        "acento": "#45C4BE",
-        "texto_acento": "#072A30"
+        "tinta": "#1A1A1C",
+        "acento": "#1A1A1C",
+        "texto_acento": "#FFFFFF"
       },
       {
-        "id": "marea",
-        "nombre": "Marea",
-        "nombre_en": "Tide",
-        "fondo": "#F1F8F8",
-        "superficie": "#FFFFFF",
-        "tinta": "#062126",
-        "acento": "#14A7A6",
-        "texto_acento": "#062126"
+        "id": "noche",
+        "nombre": "Noche",
+        "nombre_en": "Night",
+        "fondo": "#111113",
+        "superficie": "#1B1B1E",
+        "tinta": "#F2EEE7",
+        "acento": "#E6D3B3",
+        "texto_acento": "#17140F"
       },
       {
-        "id": "espuma",
-        "nombre": "Espuma",
-        "nombre_en": "Sea foam",
-        "fondo": "#FFFFFF",
+        "id": "salvia",
+        "nombre": "Salvia",
+        "nombre_en": "Sage",
+        "fondo": "#EFF1EC",
         "superficie": "#FFFFFF",
-        "tinta": "#072A30",
-        "acento": "#D9F0EE",
-        "texto_acento": "#072A30"
+        "tinta": "#18201B",
+        "acento": "#2F4A3A",
+        "texto_acento": "#FFFFFF"
       },
       {
-        "id": "altamar",
-        "nombre": "Altamar",
-        "nombre_en": "Open sea",
-        "fondo": "#031F26",
-        "superficie": "#0B4752",
-        "tinta": "#E8F8F7",
-        "acento": "#5ED3CC",
-        "texto_acento": "#031F26"
+        "id": "niebla",
+        "nombre": "Niebla",
+        "nombre_en": "Mist",
+        "fondo": "#F0F2F5",
+        "superficie": "#FFFFFF",
+        "tinta": "#161A20",
+        "acento": "#1F3550",
+        "texto_acento": "#FFFFFF"
       }
     ],
     "captura_movil": "src/assets/landings/cirugia-plastica/movil.webp",
@@ -1696,8 +1709,8 @@
     },
     "en": {
       "giro": "Plastic surgery",
-      "nombre": "Clear water",
-      "resumen": "Bilingual, photo-rich landing for plastic surgeons: patients pick a procedure, see the total price, check licenses and hospital, and book a consultation.",
+      "nombre": "Porcelain",
+      "resumen": "Bilingual landing for plastic surgeons, calm as a showroom: patients pick a procedure, see the total price, check licenses, walk the hospital photo by photo and book a consult.",
       "para": "Board-certified plastic surgeons with local and out-of-town patients (United States and other cities) who operate in a hospital and want to stop answering price and travel one by one.",
       "incluye": [
         "Bilingual: Spanish at / and English at /en/, with hreflang",
@@ -1720,18 +1733,18 @@
       ],
       "secciones": [
         "Monthly notices and sticky header: Procedures · Safety · Step by step",
-        "Full-bleed hero with a clear-water plate and a photo stream",
-        "Choose your surgery: photo selector of seven procedures",
-        "What it costs in total: receipt with balance, included and not included",
-        "Who operates on you: licenses with a Copy button",
-        "Where we operate: reveal photo and hospital walkthrough",
-        "When you get home",
-        "Your consult, step by step, with booking",
-        "Your trip, day by day, in photos",
-        "Where you recover: lodging mosaic and gallery",
+        "Hero: large title on porcelain and a lobby photo window that opens full-bleed on scroll",
+        "Choose your surgery: seven procedures in large photos with a sticky detail sheet",
+        "What it costs in total, in a dark room: the total at full scale, balance, included and not included",
+        "Who operates on you: parallax photo, a sentence that lights up word by word, licenses with Copy",
+        "Where we operate: reveal photo, hospital license and a pinned four-photo walkthrough",
+        "When you get home: a check-in line that draws itself",
+        "Your consult, step by step: two photo doors, steps that light up, booking",
+        "Your trip, day by day, in a draggable photo track",
+        "Where you recover: layered lodging collage and gallery",
         "Before you decide, ask this",
         "Your surgery on your phone (portal)",
-        "Getting to Zona Río, with a route sketch",
+        "Getting to Zona Río, with a route that draws itself",
         "Closing with ocean video and footer"
       ],
       "palabras_clave": [
